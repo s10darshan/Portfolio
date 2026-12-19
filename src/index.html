@@ -1,3 +1,5 @@
+<!-- execute `npm run dev/watch` to start tailwind build watcher -->
+
 <!doctype html>
 <html>
   <head>
@@ -9,9 +11,15 @@
   </head>
   <body class="bg-black text-white">
     <header class=" bg-white text-black">
-        <nav class="sm:px-6 lg:px-8">
-            <h1 class="text-3xl fixed top-0 w-full z-50 p-4">Darshan</h1>
-            <ul class="p-6 flex justify-end gap-6">
+        <!-- sm:px-6 adds padding of (6*4=24px) horz. padding on screens at least of 640px
+            lg:px-8 adds padding of (8*4=32px) horz. padding on screens at least of 1024px
+        -->
+        <nav class="flex items-center justify-between sm:px-6 lg:px-8">
+            <a href="index.html" class="flex items-center gap-3 p-4">
+                <img src="../images/title--D.png" alt="Darshan"
+                     class="size-20 shrink-0 object-contain">
+            </a>
+            <ul class="p-6 flex justify-end gap-6 text-xl font-bold">
                 <li class="hover:text-blue-600"><a href="pages/projects.html">Projects</a></li>
                 <li class="hover:text-blue-600"><a href="pages/education.html">Education</a></li>
                 <li class="hover:text-blue-600"><a href="pages/skills.html">Skills</a></li>
