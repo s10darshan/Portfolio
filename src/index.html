@@ -9,13 +9,20 @@
 
     <link rel="stylesheet" href="./output.css">
   </head>
-  <body class="bg-black text-white">
+
+  <!-- `min-h-screen` makes the body at least as tall as the browser window; 
+        if the contents need more room the body grows taller 
+  -->
+  <body class="bg-black text-white
+    flex flex-col min-h-screen
+  ">
     <header class=" bg-white text-black">
         <!-- sm:px-6 adds padding of (6*4=24px) horz. padding on screens at least of 640px
             lg:px-8 adds padding of (8*4=32px) horz. padding on screens at least of 1024px
         -->
         <nav class="flex items-center justify-between sm:px-6 lg:px-8">
             <a href="index.html" class="flex items-center gap-3 p-4">
+                <!-- `shirnk-0` means the size of the flex item will not shrink below a set/base size-->
                 <img src="../images/title--D.png" alt="Darshan"
                      class="size-20 shrink-0 object-contain">
             </a>
@@ -29,8 +36,16 @@
         </nav>
     </header>
 
-    <section>
-        <div class="flex flex-col items-center text-center m-20">
+    <!--
+        flex-1 (flex: 1 1 0%)
+        - flex-grow: 1   -> expands to fill available space
+        - flex-shrink: 1 -> shrinks if the container gets too tight
+        - flex-basis: 0% -> treats starting size as 0px (ignores content width)
+            so siblings share the container space equally (use flex-auto if you
+            want items to factor in their own text/content width first).
+    -->
+    <section class="flex flex-1 items-center justify-center">
+        <div class="flex flex-col items-center text-center">
             <h1 class="font-bold text-5xl md:text-6xl flex justify-center
                 
                 ">
